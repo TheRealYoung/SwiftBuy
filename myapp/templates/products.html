@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products-SwiftBuy</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'bootsrap/css/bootsrap.min.css'%}">
+    <script src="{%static 'bootstrap/js/bootsrap.min.js'%}"></script>
+</head>
+<body>
+    <button class="btn btn-danger">Home</button>
+    <button class="btn btn-primary">About Us</button>
+    <button class="btn btn-warning">Products</button>
+    <h1 class="text-center text-bg-danger">Our Products</h1>
+    <p>Explore our diverse range of products designed to meet all your needs!</p>
+    <ul>
+        <li>Electronics
+            <ul>
+                <li>Smartphones</li>
+                <li>Laptops</li>
+                <li>Headphones</li>
+            </ul>
+        </li>
+        <li>Home Appliances
+            <ul>
+                <li>Refrigerators</li>
+                <li>Washing Machines</li>
+                <li>Microwaves</li>
+            </ul>
+        </li>
+        <li>Fashion
+            <ul>
+                <li>Men's Clothing</li>
+                <li>Women's Clothing</li>
+                <li>Accessories</li>
+            </ul>
+        </li>
+    </ul>
+
+    <img src="{% static 'images/camera.jpg'%}" alt="">
+
+    
+</body>
+</html>
